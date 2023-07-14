@@ -1,5 +1,4 @@
 # Welcome to the ConlangingToolsByDoge wiki!
-# //////////////////////////////////////////
 
 ## stuff to know for wordgen:
 if you check "automatch" in wordgen then it will automatically give it a random definition
